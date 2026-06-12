@@ -1,0 +1,27 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cad.Workflow.Contracts", "src\Cad.Workflow.Contracts\Cad.Workflow.Contracts.csproj", "{2DE1D93B-96CC-4CC0-A4FA-2A413D8DE7D9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cad.ExternalApi", "src\Cad.ExternalApi\Cad.ExternalApi.csproj", "{9A174A5C-BCF9-454D-AFD9-CE21C6A1C887}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2DE1D93B-96CC-4CC0-A4FA-2A413D8DE7D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2DE1D93B-96CC-4CC0-A4FA-2A413D8DE7D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2DE1D93B-96CC-4CC0-A4FA-2A413D8DE7D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2DE1D93B-96CC-4CC0-A4FA-2A413D8DE7D9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A174A5C-BCF9-454D-AFD9-CE21C6A1C887}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A174A5C-BCF9-454D-AFD9-CE21C6A1C887}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A174A5C-BCF9-454D-AFD9-CE21C6A1C887}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A174A5C-BCF9-454D-AFD9-CE21C6A1C887}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

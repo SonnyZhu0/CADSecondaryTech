@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>CadPlugin.Framework.Abstractions</AssemblyName>
+    <RootNamespace>CadPlugin.Framework.Abstractions</RootNamespace>
+  </PropertyGroup>
+</Project>

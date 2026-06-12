@@ -1,0 +1,17 @@
+field_name,field_path,data_type,required,description_zh,description_en,example,endpoint
+templateCode,$.templateCode,string,Yes,参数化模板编码,Parametric template code,BATTERY_CELL_TEMPLATE,POST /api/workflows/parametric-modeling
+outputPartName,$.outputPartName,string,Yes,输出零件名,Output part name,CELL_21700_B,POST /api/workflows/parametric-modeling
+parameters,$.parameters,object<string,string>,No,参数键值对,Parameter key-values,"{""diameter"":""21.2""}",POST /api/workflows/parametric-modeling
+generateAssembly,$.generateAssembly,bool,No,是否生成装配体,Whether generate assembly,false,POST /api/workflows/parametric-modeling
+publishToPdm,$.publishToPdm,bool,No,是否发布PDM,Whether publish to PDM,true,POST /api/workflows/parametric-modeling
+modelFilePath,$.modelFilePath,string,Yes,模型文件路径,Model file path,D:/CADWorkspace/CELL_21700_B.sldprt,POST /api/workflows/auto-drawing
+drawingTemplateCode,$.drawingTemplateCode,string,Yes,工程图模板编码,Drawing template code,STD_A3,POST /api/workflows/auto-drawing
+viewCodes,$.viewCodes,array<string>,No,视图列表,View list,"[""Front"",""Top""]",POST /api/workflows/auto-drawing
+exportPdf,$.exportPdf,bool,No,是否导出PDF,Whether export PDF,true,POST /api/workflows/auto-drawing
+exportDxf,$.exportDxf,bool,No,是否导出DXF,Whether export DXF,true,POST /api/workflows/auto-drawing
+assemblyFilePath,$.assemblyFilePath,string,Yes,装配体文件路径,Assembly file path,D:/CADWorkspace/PACK_100AH.sldasm,POST /api/workflows/bom-management
+bomTemplateCode,$.bomTemplateCode,string,Yes,BOM模板编码,BOM template code,BOM_STD_V2,POST /api/workflows/bom-management
+expandAllLevels,$.expandAllLevels,bool,No,是否展开全部层级,Whether expand all levels,true,POST /api/workflows/bom-management
+syncToErp,$.syncToErp,bool,No,是否同步ERP,Whether sync to ERP,true,POST /api/workflows/bom-management
+exportExcel,$.exportExcel,bool,No,是否导出Excel,Whether export Excel,true,POST /api/workflows/bom-management
+workflowId,$.workflowId,guid,Yes,工作流ID,Workflow ID,4edf12c9-e3dc-42b5-9eaf-fbc51be86cd6,GET /api/workflows/{workflowId}

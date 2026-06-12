@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="..\..\build\AutoCAD.Reference.props" Condition="Exists('..\..\build\AutoCAD.Reference.props')" />
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>CadPlugin.BlockConfigDemo</AssemblyName>
+    <RootNamespace>CadPlugin.BlockConfigDemo</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\samples\block-config.sample.json" Link="samples\block-config.sample.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <Target Name="EnsureAutoCADReferencesConfigured" BeforeTargets="ResolveReferences" Condition="'$(DisableAutoCADReferenceCheck)' != 'true'">
+    <Error Condition="'$(AutoCADSdkDir)' == '' or !Exists('$(AutoCADSdkDir)\AcMgd.dll')"
+           Text="请在 build/AutoCAD.Reference.props 中正确配置 AutoCADSdkDir。" />
+  </Target>
+
+  <ItemGroup Condition="'$(AutoCADSdkDir)' != '' and Exists('$(AutoCADSdkDir)\AcMgd.dll')">
+    <Reference Include="AcMgd">
+      <HintPath>$(AutoCADSdkDir)\AcMgd.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="AcDbMgd">
+      <HintPath>$(AutoCADSdkDir)\AcDbMgd.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="AcCoreMgd">
+      <HintPath>$(AutoCADSdkDir)\AcCoreMgd.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,39 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CadPlugin.Framework.Abstractions", "src\CadPlugin.Framework.Abstractions\CadPlugin.Framework.Abstractions.csproj", "{8FD08A10-5D2B-4F9B-8B16-6881795A91D1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CadPlugin.Framework.Core", "src\CadPlugin.Framework.Core\CadPlugin.Framework.Core.csproj", "{92BC1FD8-5DC3-4C8F-B654-B3B95AC53D17}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CadPlugin.Framework.AutoCAD", "src\CadPlugin.Framework.AutoCAD\CadPlugin.Framework.AutoCAD.csproj", "{96E62977-1F80-4EA4-ACAE-C433FFBE7D42}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CadPlugin.PluginTemplate", "src\CadPlugin.PluginTemplate\CadPlugin.PluginTemplate.csproj", "{C7AB1A34-21E6-4E6C-BD60-4F7A0B05B588}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8FD08A10-5D2B-4F9B-8B16-6881795A91D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8FD08A10-5D2B-4F9B-8B16-6881795A91D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8FD08A10-5D2B-4F9B-8B16-6881795A91D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8FD08A10-5D2B-4F9B-8B16-6881795A91D1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{92BC1FD8-5DC3-4C8F-B654-B3B95AC53D17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{92BC1FD8-5DC3-4C8F-B654-B3B95AC53D17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{92BC1FD8-5DC3-4C8F-B654-B3B95AC53D17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{92BC1FD8-5DC3-4C8F-B654-B3B95AC53D17}.Release|Any CPU.Build.0 = Release|Any CPU
+		{96E62977-1F80-4EA4-ACAE-C433FFBE7D42}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{96E62977-1F80-4EA4-ACAE-C433FFBE7D42}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{96E62977-1F80-4EA4-ACAE-C433FFBE7D42}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{96E62977-1F80-4EA4-ACAE-C433FFBE7D42}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7AB1A34-21E6-4E6C-BD60-4F7A0B05B588}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7AB1A34-21E6-4E6C-BD60-4F7A0B05B588}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7AB1A34-21E6-4E6C-BD60-4F7A0B05B588}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7AB1A34-21E6-4E6C-BD60-4F7A0B05B588}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

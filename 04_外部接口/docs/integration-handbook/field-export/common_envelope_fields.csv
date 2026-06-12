@@ -1,0 +1,7 @@
+field_name,field_path,data_type,required,description_zh,description_en,example,endpoint
+sourceSystem,$.sourceSystem,string,No,来源系统，默认MES,Source system default MES,MES,POST /api/workflows/*
+correlationId,$.correlationId,string,No,幂等与追踪ID，建议全局唯一,Idempotency and trace ID globally unique,req-20260611-2001,POST /api/workflows/*
+productCode,$.productCode,string,No,产品编码,Product code,CELL-21700,POST /api/workflows/*
+productRevision,$.productRevision,string,No,产品版本，默认A,Product revision default A,B,POST /api/workflows/*
+requestedBy,$.requestedBy,string,No,发起人或发起服务,Request initiator service/user,mes-service,POST /api/workflows/*
+metadata,$.metadata,object<string,string>,No,扩展上下文，支持cadPlatform路由,Extra context supports cadPlatform routing,"{""cadPlatform"":""solidworks""}",POST /api/workflows/*

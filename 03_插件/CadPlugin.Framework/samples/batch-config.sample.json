@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "batchName": "示例批次-阀门设备",
+  "defaultLayer": "PIPE-EQPM",
+  "defaultScale": { "x": 1.0, "y": 1.0, "z": 1.0 },
+  "items": [
+    {
+      "entityType": "BlockReference",
+      "blockName": "Valve_A",
+      "layer": "PIPE-EQPM",
+      "insertPoint": { "x": 1000.0, "y": 1000.0, "z": 0.0 },
+      "scale": { "x": 1.0, "y": 1.0, "z": 1.0 },
+      "rotation": 0.0,
+      "attributes": { "TAG": "V-101", "DN": "100", "SERVICE": "WATER" }
+    },
+    {
+      "entityType": "BlockReference",
+      "blockName": "Valve_A",
+      "layer": "PIPE-EQPM",
+      "insertPoint": { "x": 1500.0, "y": 1000.0, "z": 0.0 },
+      "scale": { "x": 1.0, "y": 1.0, "z": 1.0 },
+      "rotation": 1.5708,
+      "attributes": { "TAG": "V-102", "DN": "100", "SERVICE": "GAS" }
+    },
+    {
+      "entityType": "BlockReference",
+      "blockName": "PUMP_A",
+      "layer": "EQUIP",
+      "insertPoint": { "x": 2000.0, "y": 1000.0, "z": 0.0 },
+      "scale": { "x": 1.0, "y": 1.0, "z": 1.0 },
+      "rotation": 0.0,
+      "attributes": { "TAG": "P-101", "POWER": "5.5kW", "FLOW": "120m3/h" }
+    }
+  ]
+}

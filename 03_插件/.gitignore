@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.pdb
+*.dbmdl
+*.log
+_ReSharper*/
+*.DotSettings.user
+packages/
+TestResults/

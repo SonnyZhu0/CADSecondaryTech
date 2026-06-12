@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "drawingUnit": "mm",
+  "targetSpace": "ModelSpace",
+  "entityType": "BlockReference",
+  "layer": "PIPE-EQPM",
+  "blockName": "Valve_A",
+  "insertPoint": {
+    "x": 1200.0,
+    "y": 850.0,
+    "z": 0.0
+  },
+  "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+  },
+  "rotation": 0.0,
+  "attributes": {
+    "TAG": "V-101",
+    "DN": "100",
+    "SERVICE": "WATER"
+  },
+  "style": {
+    "colorIndex": 256,
+    "linetype": "ByLayer"
+  },
+  "metadata": {
+    "source": "PDM",
+    "operator": "designer01",
+    "timestamp": "2026-06-02T10:00:00"
+  }
+}

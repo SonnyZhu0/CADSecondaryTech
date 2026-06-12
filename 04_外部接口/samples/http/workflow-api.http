@@ -1,0 +1,60 @@
+@baseUrl = http://localhost:5000
+@apiKey = replace-with-secure-key
+
+### Start parametric modeling workflow
+POST {{baseUrl}}/api/workflows/parametric-modeling
+X-API-KEY: {{apiKey}}
+Content-Type: application/json
+
+{
+  "sourceSystem": "MES",
+  "correlationId": "req-20260611-0001",
+  "productCode": "CELL-21700",
+  "productRevision": "B",
+  "requestedBy": "mes-service",
+  "templateCode": "BATTERY_CELL_TEMPLATE",
+  "outputPartName": "CELL_21700_B",
+  "parameters": {
+    "diameter": "21.2",
+    "height": "70.1",
+    "capacity": "5000"
+  },
+  "generateAssembly": false,
+  "publishToPdm": true
+}
+
+### Start auto drawing workflow
+POST {{baseUrl}}/api/workflows/auto-drawing
+X-API-KEY: {{apiKey}}
+Content-Type: application/json
+
+{
+  "sourceSystem": "MES",
+  "correlationId": "req-20260611-0002",
+  "productCode": "CELL-21700",
+  "productRevision": "B",
+  "requestedBy": "mes-service",
+  "modelFilePath": "D:/CADWorkspace/CELL_21700_B.sldprt",
+  "drawingTemplateCode": "STD_A3",
+  "viewCodes": ["Front", "Top", "Section-A"],
+  "exportPdf": true,
+  "exportDxf": true
+}
+
+### Start BOM management workflow
+POST {{baseUrl}}/api/workflows/bom-management
+X-API-KEY: {{apiKey}}
+Content-Type: application/json
+
+{
+  "sourceSystem": "MES",
+  "correlationId": "req-20260611-0003",
+  "productCode": "PACK-100AH",
+  "productRevision": "C",
+  "requestedBy": "mes-service",
+  "assemblyFilePath": "D:/CADWorkspace/PACK_100AH.sldasm",
+  "bomTemplateCode": "BOM_STD_V2",
+  "expandAllLevels": true,
+  "syncToErp": true,
+  "exportExcel": true
+}

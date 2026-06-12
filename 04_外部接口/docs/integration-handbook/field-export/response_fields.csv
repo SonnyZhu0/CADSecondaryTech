@@ -1,0 +1,11 @@
+field_name,field_path,data_type,required,description_zh,description_en,example,endpoint
+workflowId,$.workflowId,guid,Yes,工作流ID,Workflow ID,a6f47d28-cf64-4670-a5aa-9eced6c29f6a,WorkflowStartResponse
+workflowType,$.workflowType,int,Yes,工作流类型:1参数化2出图3BOM,Workflow type: 1 parametric 2 drawing 3 BOM,1,WorkflowStartResponse/WorkflowQueryResponse/CallbackPayload
+status,$.status,int,Yes,状态:1待处理2运行中3成功4失败,Status: 1 pending 2 running 3 success 4 failed,3,WorkflowStartResponse/WorkflowQueryResponse/CallbackPayload
+message,$.message,string,Yes,结果说明,Result message,Workflow succeeded.,WorkflowStartResponse/WorkflowQueryResponse/CallbackPayload
+createdAt,$.createdAt,datetimeoffset,Yes,创建时间,Creation time,2026-06-11T09:30:12.106+00:00,WorkflowQueryResponse
+completedAt,$.completedAt,datetimeoffset,No,完成时间,Completion time,2026-06-11T09:30:35.827+00:00,WorkflowQueryResponse
+correlationId,$.correlationId,string,Yes,追踪ID,Trace ID,req-20260611-2003,WorkflowQueryResponse/CallbackPayload
+sourceSystem,$.sourceSystem,string,Yes,来源系统,Source system,MES,WorkflowQueryResponse
+outputs,$.outputs,object<string,string>,Yes,输出字典,Output dictionary,"{""bomCode"":""BOM-20260611093035""}",WorkflowQueryResponse/CallbackPayload
+code,$.code,string,Yes,回调确认码,Callback ack code,OK,POST /api/integration/mes/callback or /erp/callback

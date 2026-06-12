@@ -1,0 +1,13 @@
+{
+  "pluginName": "CadPlugin.PluginTemplate",
+  "logDirectory": "logs",
+  "logRetentionDays": 30,
+  "logLevel": "Info",
+  "defaultLayer": "0",
+  "batchPageSize": 50,
+  "hotReload": false,
+  "extensions": {
+    "companyName": "MyCompany",
+    "projectCode": "PROJ-001"
+  }
+}

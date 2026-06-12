@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <AutoCADSdkDir>C:\Program Files\Autodesk\AutoCAD 2024</AutoCADSdkDir>
+    <DisableAutoCADReferenceCheck>false</DisableAutoCADReferenceCheck>
+  </PropertyGroup>
+</Project>

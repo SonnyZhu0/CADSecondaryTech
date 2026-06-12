@@ -1,0 +1,11 @@
+<Project>
+  <PropertyGroup>
+    <!--
+      将本文件复制为 AutoCAD.Reference.props 后填写实际 SDK 或 AutoCAD 安装目录。
+      常见目录示例：
+      C:\Program Files\Autodesk\AutoCAD 2024
+    -->
+    <AutoCADSdkDir>C:\Program Files\Autodesk\AutoCAD 2024</AutoCADSdkDir>
+    <DisableAutoCADReferenceCheck>false</DisableAutoCADReferenceCheck>
+  </PropertyGroup>
+</Project>
